@@ -1,0 +1,19 @@
+# Nginx Proxy Manager, SSL certificates and MariaDB data
+data/
+letsencrypt/
+mysql/
+
+# Environment and secrets
+.env
+*.env
+
+# Logs
+*.log
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
